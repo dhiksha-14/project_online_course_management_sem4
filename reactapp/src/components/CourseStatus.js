@@ -1,3 +1,4 @@
+// src/components/CourseStatus.js
 import React, { useContext } from "react";
 import { CourseContext } from "../context/CourseContext";
 
