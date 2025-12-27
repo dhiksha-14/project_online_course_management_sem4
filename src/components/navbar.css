@@ -1,0 +1,50 @@
+/* Navbar container */
+.navbar {
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+  padding: 16px 0;
+  display: flex;
+  justify-content: center; /* center navbar horizontally */
+  align-items: center;     /* center vertically */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Container for buttons */
+.nav-center {
+  display: flex;
+  gap: 24px;      /* space between buttons */
+  flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+/* Navbar buttons */
+.nav-btn {
+  text-decoration: none;
+  color: white;
+  padding: 12px 30px;       /* larger padding for oval shape */
+  border-radius: 50px;       /* perfect oval */
+  background: rgba(255, 255, 255, 0.15); /* glass effect */
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover effect */
+.nav-btn:hover {
+  background: #38bdf8;
+  color: #0f172a;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(56, 189, 248, 0.4);
+}
+
+/* Active / click effect */
+.nav-btn:active {
+  transform: scale(0.95);
+}
+
